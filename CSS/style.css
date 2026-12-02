@@ -199,6 +199,7 @@ footer {
 }
 
 .nav-foot{
+    width: 100%;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -227,7 +228,7 @@ footer {
 @media (max-width: 768px) {
 
     .header {
-        padding: 30px 6%;
+        padding: 30px ;
         min-height: 100vh;
     }
 
@@ -250,7 +251,7 @@ footer {
 
     .interactive {
         flex-direction: column;
-        margin: 80px 6%;
+        margin: 80px ;
         align-items: center;
     }
 
@@ -267,6 +268,15 @@ footer {
 
     .text h2 {
         font-size: 28px;
+    }
+    .grid-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 20px 40px;
+    }
+    .nav-foot{
+        flex-direction: column;
+        gap: 30px;
     }
 }
 
