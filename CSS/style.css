@@ -222,3 +222,65 @@ footer {
     display: flex;
     justify-content: space-between;
 }
+* RESPONSIVE DESIGN */ 
+
+@media (max-width: 768px) {
+
+    .header {
+        padding: 30px 6%;
+        min-height: 100vh;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero-container {
+        margin-top: 120px;
+        padding: 20px;
+        width: 100%;
+    }
+
+    .interactive {
+        flex-direction: column;
+        margin: 80px 6%;
+        align-items: center;
+    }
+
+    .image {
+        width: 100%;
+    }
+
+    .text {
+        position: static;
+        width: 100%;
+        padding: 35px 15px;
+        text-align: center;
+    }
+
+    .text h2 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    nav ul {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero-container h2 {
+        font-size: 38px;
+    }
+}
